@@ -694,6 +694,8 @@ class AddonManagerWindow(QWidgetWithStylePreview):
         Opens addons_cache database and creates new database if
         one doesn't exist or the current one has an outdated structure
         """
+        addons_cache_exists = self.ADDONS_CACHE_PATH.exists()
+
         self.ADDONS_CACHE_PATH.parent.mkdir(parents=True, exist_ok=True)
         self.conn = sqlite3.connect(str(self.ADDONS_CACHE_PATH))
         self.c = self.conn.cursor()
@@ -701,12 +703,12 @@ class AddonManagerWindow(QWidgetWithStylePreview):
         self.c.execute("PRAGMA journal_mode=WAL")
         self.c.execute("PRAGMA synchronous=NORMAL;")
 
-        if self.ADDONS_CACHE_PATH.exists():
+        if addons_cache_exists:
             # Replace old database if its structure is out of date.
             if self.isCurrentDBOutdated():
                 self.closeDB()
                 self.ADDONS_CACHE_PATH.unlink()
-                await self.createDB()
+                await self.openDB()
         else:
             await self.createDB()
 
