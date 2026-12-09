@@ -1,5 +1,34 @@
 # Changelog
 
+## 2.1.5 (2026-12-09)
+
+### Improvements
+
+- (network): Use httpx2, system certificates store
+- (wine): WINE methods config, async, network retries, hash checking
+- (wine): disable antialiasing with kosmickrisp
+- (wine): default to `MOLTENVK_LEGACY` WINE method on aarch64 macOS
+- (utilities): Fix progress suffix spacing
+- (patch_game): Robust retry behavior
+- (addon_manager): Fix DDO first open remote add-ons loading
+- (addon_manager): Use httpx2 with retries for addon downloads
+- (addon_manager): Fix outdated mark on double update check
+- (addon_manager): Async feed fetching
+- (addon_manager): Async loading
+- (addon_manager): Re-search after addons button addon uninstall
+- (addon_manager): Don't prompt about dependents when updating
+- (addon_manager): use sqlite WAL journal mode
+- (addon_manager): Fix new DB creation
+
+### Internal
+
+- build(deps): update
+- refactor: update `__about__`
+- fix(config_manager): mutable defaults
+- fix(build): macos-14 image -> macos-15 image
+- refactor: enable more Ruff rules
+- docs(changelog): format
+
 ## 2.1.4 (2026-10-04)
 
 ### Improvements
