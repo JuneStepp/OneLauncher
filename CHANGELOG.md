@@ -3,6 +3,7 @@
 ## 2.1.4 (2026-10-04)
 
 ### Improvements
+
 - (wine): Disable frill color on macOS
 - (network/world): Fix ghost world status
 - (addon_manager): Fix HTTPS context
@@ -14,6 +15,7 @@
 - (cli): Add game, username, and locale dynamic completions
 
 ### Internal
+
 - refactor(wine): remove unused Proton code
 - build(deps): add 1 week cooldown
 - build(deps): update
@@ -23,6 +25,7 @@
 ## 2.1.3 (2026-07-16)
 
 **Important macOS info**:
+
 - Frills memory leak is fixed on Intel Macs and otherwise limited. Intel users can turn
   their frills back on. Others with at least 16GB of RAM can as well.
 - Antialiasing will no longer cause graphical artifacts. It can be turned back on.
@@ -45,12 +48,14 @@
 ## 2.1.2 (2026-06-28)
 
 **Important macOS info**:
+
 - On macOS, there is currently a memory leak when frills are enabled in the in-game
   settings.
 - There are some minor graphical glitches in this update if antialiasing is enabled in
   the in-game settings on Apple Silicon macs.
 
 **Important Linux info**:
+
 - The frills related memory leak should be fixed.
 
 ### Improvements
@@ -96,15 +101,18 @@
 
 ## 2.1.0 (2026-01-01)
 
-Plenty of fixes and improvements. A few of the most notable are first-class macOS support, splash screens and initial data patching support, new game installation on macOS and Linux, and an option to close OneLauncher once a game is started. The full changelog is below.
+Plenty of fixes and improvements. A few of the most notable are first-class macOS
+support, splash screens and initial data patching support, new game installation on
+macOS and Linux, and an option to close OneLauncher once a game is started. The full
+changelog is below.
 
 ### Features
 
-- [**breaking**] Switch to Cyclopts for CLI
-    - Options with choices use hyphens. Example: `--game lotro_preview` ->
-      `--game lotro-preview`
-    - `--startup-script` -> `--startup-scripts`
-    - Shell completions need to be reinstalled.
+- **breaking**: Switch to Cyclopts for CLI
+  - Options with choices use hyphens. Example: `--game lotro_preview` ->
+    `--game lotro-preview`
+  - `--startup-script` -> `--startup-scripts`
+  - Shell completions need to be reinstalled.
 - Add option to close OneLauncher once a game is started
 - Add `log_verbosity` option
 - Sort old worlds to bottom of worlds list
@@ -114,9 +122,11 @@ Plenty of fixes and improvements. A few of the most notable are first-class macO
 - Mac WINE support
 - Add macOS building
 - Add macOS installation section to README.md
-- Get rid of the start game window. Running the game is done fully from the main window now.
+- Get rid of the start game window. Running the game is done fully from the main window
+  now.
 - Support patching for splash screens and initial data
-- Allow creating new game installations. This is disabled on Windows for now pending testing.
+- Allow creating new game installations. This is disabled on Windows for now pending
+  testing.
 - Set important `UserPreferences.ini` values
 - Remove patch client filename option from settings window
 - Use icons for select from file browser buttons
@@ -192,7 +202,9 @@ Plenty of fixes and improvements. A few of the most notable are first-class macO
 
 This update has quite a few small fixes and improvements. The full changelog is below.
 
-**If you are a Linux user with a very old Nvidia GPU (Kepler or earlier), this update may cause issues. A recent game update necessitated updating DXVK to a version that doesn't support those cards.**
+**If you are a Linux user with a very old Nvidia GPU (Kepler or earlier), this update
+may cause issues. A recent game update necessitated updating DXVK to a version that
+doesn't support those cards.**
 
 ### Features
 
@@ -263,11 +275,13 @@ A few fixes including support for the Mordor Legendary World.
 
 ## 2.0 (2024-07-16)
 
-After 3 years, nearly 400 commits, and more than a few postponed features, 2.0 does seem to be out. Here's my best shot at a very high level overview of what's changed:
+After 3 years, nearly 400 commits, and more than a few postponed features, 2.0 does seem
+to be out. Here's my best shot at a very high level overview of what's changed:
 
 - Almost all code redesigned and vastly improved
 - Robust support for any number of current, past, future🤞, and custom game versions
-- UI is resizable, uses system theme, and adapts to font size and color changes on the fly
+- UI is resizable, uses system theme, and adapts to font size and color changes on the
+  fly
 - Full CLI for new config system
 - aaaand.. mo-ore
 
@@ -284,36 +298,44 @@ Just a quick fix for the in-game store with the 64-bit client on Windows.
 ## 1.2.7 (2021-06-14)
 
 - Fixed getting the status of legendary servers
-- Downgraded SSL cipher level for game servers. Fixes connection for some Linux distros. Fix by @gtbX
+- Downgraded SSL cipher level for game servers. Fixes connection for some Linux distros.
+  Fix by @gtbX
 - Fixed no Keyring backend being chosen when program is compiled with Nuitka
 - Fixed window dragging on Wayland
 
 ## 1.2.6 (2021-04-29)
 
-This release implements some important fixes for the addon manager and adds the --language launch argument.
+This release implements some important fixes for the addon manager and adds the
+--language launch argument.
 
 - Removed unused import
 - Re-enabled table headers that got automatically disabled in addon manager
 - Fixed addon manager UI breaking when OS text size is changed
-- Added launch argument to set the game client language. This was requested by @wduda for easier plugin testing
+- Added launch argument to set the game client language. This was requested by @wduda
+  for easier plugin testing
 
 ## 1.2.5 (2021-04-25)
 
-This is a quick hotfix for the in-game store with the 64-bit client on Windows. The WINE version is also updated for Mac and Linux users.
+This is a quick hotfix for the in-game store with the 64-bit client on Windows. The WINE
+version is also updated for Mac and Linux users.
 
 - Fixed in-game store issue on Windows builds with the 64-bit client
 - Updated WINE
 
 ## 1.2.4 (2021-04-16)
 
-This release has some small improvements and important fixes. Most importantly the certificates needed for logging into LOTRO have been updated and a bug affecting the installation of some plugins has been fixed. Thanks to @mja00 and @gtbX for their code contributions to this update.
+This release has some small improvements and important fixes. Most importantly the
+certificates needed for logging into LOTRO have been updated and a bug affecting the
+installation of some plugins has been fixed. Thanks to @mja00 and @gtbX for their code
+contributions to this update.
 
 - Support for the Win32 legacy client in the UI
 - Improved element spacing in the settings window
 - Updated WINE and DXVK
 - Added just in case check to stop plugin folder from being accidentally deleted
 - Minor code style fixes
-- Fixed installation of plugins with file names that include the plugin's root folder name
+- Fixed installation of plugins with file names that include the plugin's root folder
+  name
 - Updated to PySide6. This allows OneLauncher to run on LMDE
 - Setup Poetry for dependency management
 - Fixed buttons in addon manager that overlapped other elements
@@ -322,7 +344,9 @@ This release has some small improvements and important fixes. Most importantly t
 
 ## 1.2.3 (2020-11-27)
 
-This release has some small fixes and improvements. Most notably FSYNC support is added, and the first language detected is used by default rather than English. This improves the user experience for those that don't have English installed with their client.
+This release has some small fixes and improvements. Most notably FSYNC support is added,
+and the first language detected is used by default rather than English. This improves
+the user experience for those that don't have English installed with their client.
 
 - Updated WINE and DXVK
 - Fixed typo in change log
@@ -338,7 +362,9 @@ This release has some small fixes and improvements. Most notably FSYNC support i
 
 ## 1.2.2 (2020-08-14)
 
-This release fixes language selection and allows specification of startup game with a launch argument. This can be used to make different shortcuts for quickly accessing OneLauncher with different games.
+This release fixes language selection and allows specification of startup game with a
+launch argument. This can be used to make different shortcuts for quickly accessing
+OneLauncher with different games.
 
 - Fixed language selection
 - Startup game selection with `--game` launch argument
@@ -346,7 +372,9 @@ This release fixes language selection and allows specification of startup game w
 
 ## 1.2.1 (2020-08-07)
 
-This release fixes some important bugs and allows developers to request a Python script to be run on every game launch. **The user has to give permission for every addon that does this since these scripts have the equivalent power of an executable file.**
+This release fixes some important bugs and allows developers to request a Python script
+to be run on every game launch. **The user has to give permission for every addon that
+does this since these scripts have the equivalent power of an executable file.**
 
 - Dynamic documents folder detection on Windows
 - Fixed .plugincompendium file finding on Windows
@@ -358,7 +386,9 @@ This release fixes some important bugs and allows developers to request a Python
 
 ## 1.2 (2020-07-28)
 
-The main feature of this release is the addon manager, but a ton more was done. Thanks to everyone on the LOTRO discord server who helped out with testing. Especially the ever detail oriented ShoeMaker/Technical-13.
+The main feature of this release is the addon manager, but a ton more was done. Thanks
+to everyone on the LOTRO discord server who helped out with testing. Especially the ever
+detail oriented ShoeMaker/Technical-13.
 
 - Addon manager
   - Manage, update, and browse/download:
@@ -374,7 +404,10 @@ The main feature of this release is the addon manager, but a ton more was done. 
 
 ## 1.1 (2019-08-10)
 
-This is a big release that adds a lot of polish and usability to OneLauncher. With the built in prefix it is now possible to always run LOTRO and DDO in the best way possible without any knowledge of Wine. Even an install on a separate windows partition should work!
+This is a big release that adds a lot of polish and usability to OneLauncher. With the
+built in prefix it is now possible to always run LOTRO and DDO in the best way possible
+without any knowledge of Wine. Even an install on a separate windows partition should
+work!
 
 - Redone setup wizard
 - Auto setup OneLauncher Wine prefix (In game stores should work)
@@ -388,7 +421,8 @@ This is a big release that adds a lot of polish and usability to OneLauncher. Wi
 
 ## 1.0 (2019-06-21)
 
-My first release with many updates for the modern day and design improvements. I'm having a lot of fun with this, so I hope you enjoy it too!
+My first release with many updates for the modern day and design improvements. I'm
+having a lot of fun with this, so I hope you enjoy it too!
 
 - Redone UI
 - 64-bit client support
@@ -401,32 +435,44 @@ My first release with many updates for the modern day and design improvements. I
 
 ### 0.2.6
 
-- Updated certificate chain to new SSL certificates after recent update (22.0.1 or possibly 22) update by SSG broke authentication using the old certs.
+- Updated certificate chain to new SSL certificates after recent update (22.0.1 or
+  possibly 22) update by SSG broke authentication using the old certs.
 
 ### 0.2.5
 
-- Added code to check for local game client override in TurbineLauncher.exe.config in game directory. This is to handle workaround from SSG for game client crashes on Windows XP/Vista platforms that also affects Linux users running the game under wine. For more information see link below.
+- Added code to check for local game client override in TurbineLauncher.exe.config in
+  game directory. This is to handle workaround from SSG for game client crashes on
+  Windows XP/Vista platforms that also affects Linux users running the game under wine.
+  For more information see link below.
   - <https://www.lotro.com/forums/showthread.php?654273-Windows-XP-and-Vista-Launcher-Issues-Solution>
 
 ### 0.2.4
 
-- News feed fixed. Apparently Turbine changed the content encoding of the news feed to gzip and retrieving the news feed was failing. We now accept gzip content encoding for the news feed by default and check the Content-Encoding header and uncompress if content is gzip.
+- News feed fixed. Apparently Turbine changed the content encoding of the news feed to
+  gzip and retrieving the news feed was failing. We now accept gzip content encoding for
+  the news feed by default and check the Content-Encoding header and uncompress if
+  content is gzip.
 - Also some palette adjustments to the widgets (darker theme)
 
 ### 0.2.3
 
-- Localization changes from hcjiv1 and Arek75. Turbine has removed the client local files for each language. Now each language has a separate subdirectory. If the client local file is not found then I (hcjiv1) pick languages based on those subdirectories.  Thanks to hcjiv1 and Arek75.
+- Localization changes from hcjiv1 and Arek75. Turbine has removed the client local
+  files for each language. Now each language has a separate subdirectory. If the client
+  local file is not found then I (hcjiv1) pick languages based on those subdirectories.
+  Thanks to hcjiv1 and Arek75.
 - Version bump to 0.2.3
 
 ### 0.2.2
 
-- Fixes for Update 15.1 changes to launcher.config argument template.  Turbine is now using crashserverurl and DefaultUploadThrottleMbps in the argument template.
+- Fixes for Update 15.1 changes to launcher.config argument template. Turbine is now
+  using crashserverurl and DefaultUploadThrottleMbps in the argument template.
 - Version bump to 0.2.2.
 
 ### 0.2.1
 
 - Fixes for launcher.config XML Changes and version bump to 0.2.1
-- Fix for 20-Nov-2014 slight changes to WorldQueue.config by Turbine which broke pylotro.
+- Fix for 20-Nov-2014 slight changes to WorldQueue.config by Turbine which broke
+  pylotro.
 
 ### 0.2.0
 
@@ -457,7 +503,8 @@ My first release with many updates for the modern day and design improvements. I
 
 ### 0.1.11
 
-- Now that DDO is free-to-play there is no longer a need to reject accounts flagged as inactive (DDO only)
+- Now that DDO is free-to-play there is no longer a need to reject accounts flagged as
+  inactive (DDO only)
 
 ### 0.1.10
 
@@ -481,9 +528,13 @@ My first release with many updates for the modern day and design improvements. I
 ### 0.1.7
 
 - Fixed problem that was stopping Windows version use proper web browser widget
-- Windows version now smaller in size (due to allowing py2exe to put all pyc files in zip file)
-- Due to issues with child windows drawing under the parent window on some systems, add option under tools so that all child windows hide the parent and the redisplay the parent when finished
-- Due to the windows version providing a standalone solution the generation of a Mac OS X app file has been withdrawn
+- Windows version now smaller in size (due to allowing py2exe to put all pyc files in
+  zip file)
+- Due to issues with child windows drawing under the parent window on some systems, add
+  option under tools so that all child windows hide the parent and the redisplay the
+  parent when finished
+- Due to the windows version providing a standalone solution the generation of a Mac OS
+  X app file has been withdrawn
 
 ### 0.1.6.2
 
@@ -504,10 +555,12 @@ My first release with many updates for the modern day and design improvements. I
 
 ### 0.1.4
 
-- Log windows (Patch/Run Game) exit button renamed abort while running - display message when finished/aborted
+- Log windows (Patch/Run Game) exit button renamed abort while running - display message
+  when finished/aborted
 - Finished MacOSX .app file functions
 - DDO test server uses login queues [365538]
-- Some versions of PyQt4 had problem with multi-line message in ui/winSelectAccount.ui [365541]
+- Some versions of PyQt4 had problem with multi-line message in ui/winSelectAccount.ui
+  [365541]
 
 ### 0.1.3
 
@@ -519,7 +572,8 @@ My first release with many updates for the modern day and design improvements. I
 ### 0.1.2
 
 - Improved error trapping when servers are down
-- Rename PyLotRO folder PyLotROLauncher so that people extracting on Windows didn't get errors
+- Rename PyLotRO folder PyLotROLauncher so that people extracting on Windows didn't get
+  errors
 
 ### 0.1.1
 
@@ -529,7 +583,7 @@ My first release with many updates for the modern day and design improvements. I
 
 ### 0.1.0
 
-    - Initial version of PyLotRO, direct port from LotROLinux
+- Initial version of PyLotRO, direct port from LotROLinux
 
 ## LotROLinux (C# Program). Predecessor to PyLotRO
 
@@ -539,7 +593,8 @@ My first release with many updates for the modern day and design improvements. I
 
 ### 0.9.7
 
-- If no login queue URLs are returned skip the join world queue section of the LOTRO login
+- If no login queue URLs are returned skip the join world queue section of the LOTRO
+  login
 
 ### 0.9.6
 
@@ -561,7 +616,8 @@ My first release with many updates for the modern day and design improvements. I
 ### 0.9.3
 
 - Removed complex patch window and recoded the simple patch window to be more responsive
-- DDO falls back to dndlauncher.exe.config if TurbineLauncher.exe.config not found in the game directory
+- DDO falls back to dndlauncher.exe.config if TurbineLauncher.exe.config not found in
+  the game directory
 
 ### 0.9.2
 
@@ -590,16 +646,19 @@ My first release with many updates for the modern day and design improvements. I
 
 ### 0.7.6
 
-- If multiple game accounts exist for the specified user account then display a window to allow user to choose which account to use
+- If multiple game accounts exist for the specified user account then display a window
+  to allow user to choose which account to use
 
 ### 0.7.5
 
-- Added a simple status window version of the patch window as US version still causing problems.
+- Added a simple status window version of the patch window as US version still causing
+  problems.
 
 ### 0.7.4
 
 - Prevent launcher crashing if authentification server is down
-- You can now have two versions of LOTRO and two of DDO (for anyone who has the test client or just needs more than one)
+- You can now have two versions of LOTRO and two of DDO (for anyone who has the test
+  client or just needs more than one)
 - Switched to using gmcs & 2.0 of the framework for better list and string handling.
 
 ### 0.7.3
@@ -612,16 +671,19 @@ My first release with many updates for the modern day and design improvements. I
 
 - Exceptions raised during patching process should now be handled
 - Added option to save wine output to file run.log in config directory
-- Patching process should handle incorrect version of patchclient.dll and the log file being locked
+- Patching process should handle incorrect version of patchclient.dll and the log file
+  being locked
 - Added .desktop file & icon
 
 ### 0.7.1
 
-Fixed problem with realm not being saved correctly in config file and a coredump problem with the gecko browser when switching games
+- Fixed problem with realm not being saved correctly in config file and a coredump
+  problem with the gecko browser when switching games
 
 ### 0.7
 
-- Install the game using make install, no need to manually copy files also can be ran from anywhere so no need to change into the game directory
+- Install the game using make install, no need to manually copy files also can be ran
+  from anywhere so no need to change into the game directory
 - Converted GUI from Stetic to Glade
 
 ### 0.6.1
@@ -630,7 +692,8 @@ Fixed problem with realm not being saved correctly in config file and a coredump
 
 ### 0.6
 
-- Patch option added under Options tab. At present the hi-res graphics files are not patched.
+- Patch option added under Options tab. At present the hi-res graphics files are not
+  patched.
 
 ### 0.5.5
 
@@ -642,7 +705,8 @@ Fixed problem with realm not being saved correctly in config file and a coredump
 
 ### 0.5.3
 
-- Fixed another authentication problem caused by having an active & inactive LOTRO subscription
+- Fixed another authentication problem caused by having an active & inactive LOTRO
+  subscription
 
 ### 0.5.2
 
@@ -650,11 +714,13 @@ Fixed problem with realm not being saved correctly in config file and a coredump
 
 ### 0.5.1
 
-- Fixed bug with game authenticating wrong game if multiple game entries exist on auth server (ie one for LOTRO and one for DDO)
+- Fixed bug with game authenticating wrong game if multiple game entries exist on auth
+  server (ie one for LOTRO and one for DDO)
 
 ### 0.5
 
-- Launcher now detects if game folder contains Lord of the Rings Online or Dungeons & Dragons Online and reconfigures itself accordingly.
+- Launcher now detects if game folder contains Lord of the Rings Online or Dungeons &
+  Dragons Online and reconfigures itself accordingly.
 
 ### 0.4
 
@@ -700,7 +766,8 @@ Fixed problem with realm not being saved correctly in config file and a coredump
 
 ### 1.1.0 (2014-11-25)
 
-- Update to configuration "parser" and game template generation necessary to reflect changes to the game configuration files
+- Update to configuration "parser" and game template generation necessary to reflect
+  changes to the game configuration files
   - contributor: blosco (and others) in the official LotRO forum
 
 ### 1.0.1 (2014-04-09)
@@ -734,37 +801,46 @@ Fixed problem with realm not being saved correctly in config file and a coredump
 ### 0.9.9c (2008-04-10)
 
 - Added choice for patching (default: start without patching)
-- Changed language check to now return the proper language code so that the patching works properly now wrt. the splash screen (ie: DE->de EN->en EN_GB->en_GB)
-- Added choice for subscription to use when more than one `<GameSubscription>` sections exist in `GLSAuthServer` config
+- Changed language check to now return the proper language code so that the patching
+  works properly now wrt. the splash screen (ie: DE->de EN->en EN_GB->en_GB)
+- Added choice for subscription to use when more than one `<GameSubscription>` sections
+  exist in `GLSAuthServer` config
   - contributors: ct_traveller and JediMastyre (multiple subscriptions)
 
 ### 0.9.9b (2008-01-28)
 
-- fixed an issue with the `GLSDataCenter` config file downloaded from Turbine containing more than one `<Datacenter>` section
+- fixed an issue with the `GLSDataCenter` config file downloaded from Turbine containing
+  more than one `<Datacenter>` section
 
 ### 0.9.9 (2008-01-02)
 
-- MAJOR breakthrough with the patching. Earlier attempts at linking against the dll functions stalled due to missing function prototypes. Blatantly simple call using the rundll interface does the trick
+- MAJOR breakthrough with the patching. Earlier attempts at linking against the dll
+  functions stalled due to missing function prototypes. Blatantly simple call using the
+  rundll interface does the trick
   - contributor: Robert Getter ("rundll32.exe PatchClient,Patch")
 
 ### 0.9.7 (2007-11-20)
 
-- Can now be called from elsewhere, will change to the game dir (still needs to reside there, of course)
+- Can now be called from elsewhere, will change to the game dir (still needs to reside
+  there, of course)
 
 ### 0.9.6 (2007-08-07)
 
-- Changed account id extraction to look for the correct game, too so that it works for subscribers of other turbine games (DDO)
+- Changed account id extraction to look for the correct game, too so that it works for
+  subscribers of other turbine games (DDO)
   - contributor: thealb
 
 ### 0.9.5 (2007-05-30)
 
-- Changed to SOAP for `LoginAccount` as well (same reason as 0.9.4). SOAP snippet taken from lotroeugls.com service description
+- Changed to SOAP for `LoginAccount` as well (same reason as 0.9.4). SOAP snippet taken
+  from lotroeugls.com service description
 - Also switched off wine debugging msgs to increase performance
   - contributor: kegie (suggested WINEDEBUG=fixme-all)
 
 ### 0.9.4 (2007-05-29)
 
-- Changed to SOAP for `GetDatacenters` due to non-EU LOTRO datacenter (US/AU/others) not accepting HTTP GET
+- Changed to SOAP for `GetDatacenters` due to non-EU LOTRO datacenter (US/AU/others) not
+  accepting HTTP GET
   - contributor: Fitzy_oz (SOAP request body)
 
 ### 0.9.3 (2007-05-27)
