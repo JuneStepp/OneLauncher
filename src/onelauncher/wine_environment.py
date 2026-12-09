@@ -464,10 +464,7 @@ class WineManager:
 
     def get_default_wine_method(self) -> WineMethod:
         if sys.platform == "darwin":
-            if platform.machine() == "x86_64":
-                return WineMethod.MOLTENVK_LEGACY
-            else:
-                return WineMethod.MOLTENVK_WINEHQ
+            return WineMethod.MOLTENVK_LEGACY
         else:
             return WineMethod.LINUX
 
