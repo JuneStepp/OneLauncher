@@ -386,6 +386,7 @@ class AddonManagerWindow(QWidgetWithStylePreview):
         if game_config.game_type == GameType.DDO:
             self.ui.tableSkinsInstalled.setObjectName("tableSkinsDDOInstalled")
             self.ui.tableSkins.setObjectName("tableSkinsDDO")
+            self.ui.stackedWidgetInstalled.setCurrentWidget(self.ui.pageSkinsInstalled)
 
     async def run(self) -> None:
         self.setup_ui()
@@ -400,7 +401,6 @@ class AddonManagerWindow(QWidgetWithStylePreview):
             ):
                 await self.loadInstalledAddons()
                 self.nursery.start_soon(self.loadRemoteAddons)
-
             else:
                 await self.loadInstalledAddons()
                 await self.loadRemoteAddons()
