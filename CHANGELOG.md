@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.1.6 (2026-12-11)
+
+Update macOS WINE download URLs.
+
 ## 2.1.5 (2026-12-09)
 
 ### Improvements
