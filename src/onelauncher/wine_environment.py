@@ -398,7 +398,7 @@ class WineManager:
         self._wine_10_macos_sikarugir = WineComponent(
             wine_environment=self.wine_environment,
             version="WS12WineSikarugir10.0_6",
-            url="https://github.com/Sikarugir-App/Engines/releases/download/v1.0/WS12WineSikarugir10.0_6.tar.xz",
+            url="https://github.com/JuneStepp/Sikarugir-Engines/releases/download/v1.0/WS12WineSikarugir10.0_6.tar.xz",
             wine_type="sikarugir",
             sha256_hash="9da7ee0cbf386522f3a9906943726d9c3c125dbbd9ab120e3cde80e88d6091b2",
             compression_format="xztar",
@@ -406,7 +406,7 @@ class WineManager:
         self._wine_11_macos_sikarugir = WineComponent(
             wine_environment=self.wine_environment,
             version="WS11WineSikarugir11.0_1",
-            url="https://github.com/Sikarugir-App/Engines/releases/download/v1.0/WS11WineSikarugir11.0_1.tar.xz",
+            url="https://github.com/JuneStepp/Sikarugir-Engines/releases/download/v1.0/WS11WineSikarugir11.0_1.tar.xz",
             wine_type="sikarugir",
             sha256_hash="266e852bdb98e80da09f09d4ee10fd9fd3dbb6b18b0801c0836f1430c4979fb6",
             compression_format="xztar",
@@ -414,7 +414,7 @@ class WineManager:
         self._wine_11_macos = WineComponent(
             wine_environment=self.wine_environment,
             version="wine-stable-11.0_1-osx64",
-            url="https://github.com/Gcenx/macOS_Wine_builds/releases/download/11.0_1/wine-stable-11.0_1-osx64.tar.xz",
+            url="https://github.com/JuneStepp/Sikarugir-Engines/releases/download/v1.0/wine-stable-11.0_1-osx64.tar.xz",
             wine_type="winehq",
             sha256_hash="b50dc50ec7f41d58b115a6b685d4d1315ba3c797bd3aa0f49213f2703cb82388",
             compression_format="xztar",
@@ -425,7 +425,7 @@ class WineManager:
             SikarugirTemplateComponent,
             wine_environment=self.wine_environment,
             version="Template-1.0.11",
-            url="https://github.com/Sikarugir-App/Wrapper/releases/download/v1.0/Template-1.0.11.tar.xz",
+            url="https://github.com/JuneStepp/Sikarugir-Template/releases/download/v1.0/Template-1.0.11.tar.xz",
             sha256_hash="9fa15479e7ff6abd99c1d07be285fb95f41fc6991586502427152b1f7d6ccb8a",
             compression_format="xztar",
         )
@@ -433,7 +433,7 @@ class WineManager:
             SikarugirTemplateComponent,
             wine_environment=self.wine_environment,
             version="Template-1.0.27",
-            url="https://github.com/Sikarugir-App/Template/releases/download/v1.0/Template-1.0.27.tar.xz",
+            url="https://github.com/JuneStepp/Sikarugir-Template/releases/download/v1.0/Template-1.0.27.tar.xz",
             sha256_hash="dd0778f7b553d63df9b0f4e2cda3f3c6c005aabb75588c84d604afe80cdedbb9",
             compression_format="xztar",
         )
